@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Organic coral blob - soft flowing curves -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="180dp"
+    android:viewportWidth="180"
+    android:viewportHeight="180">
+    <path
+        android:fillColor="#35FFAB91"
+        android:pathData="M90,10
+            C50,20 20,55 25,95
+            C30,135 70,165 110,170
+            C150,175 175,150 178,110
+            C181,70 160,35 120,18
+            C90,5 130,0 90,10 Z" />
+</vector>

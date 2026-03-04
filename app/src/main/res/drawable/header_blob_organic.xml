@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Organic blob shape - soft irregular curves -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path
+        android:fillColor="#30FFFFFF"
+        android:pathData="M100,20
+            C140,20 170,50 175,90
+            C180,130 160,165 120,180
+            C80,195 45,180 25,145
+            C5,110 15,65 50,40
+            C85,15 60,20 100,20 Z" />
+</vector>

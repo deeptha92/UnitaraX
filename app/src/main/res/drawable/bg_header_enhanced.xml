@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base gradient: teal to coral (diagonal) -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="135"
+                android:startColor="@color/header_gradient_start"
+                android:centerColor="@color/header_gradient_mid"
+                android:endColor="@color/header_gradient_end"
+                android:type="linear" />
+        </shape>
+    </item>
+    <!-- Radial glow - top-right for depth -->
+    <item android:gravity="top|end">
+        <shape android:shape="oval">
+            <gradient
+                android:gradientRadius="220dp"
+                android:startColor="#35FFFFFF"
+                android:endColor="#00000000"
+                android:type="radial" />
+            <size
+                android:width="340dp"
+                android:height="340dp" />
+        </shape>
+    </item>
+    <!-- Soft coral glow - bottom-left -->
+    <item android:gravity="bottom|start">
+        <shape android:shape="oval">
+            <gradient
+                android:gradientRadius="140dp"
+                android:startColor="#28FFAB91"
+                android:endColor="#00000000"
+                android:type="radial" />
+            <size
+                android:width="260dp"
+                android:height="200dp" />
+        </shape>
+    </item>
+</layer-list>

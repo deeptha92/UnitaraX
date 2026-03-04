@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="header_height">280dp</dimen>
+    <dimen name="card_corner_radius">24dp</dimen>
+    <dimen name="card_elevation">6dp</dimen>
+
+    <dimen name="grid_spacing_outer">16dp</dimen>
+    <dimen name="grid_spacing_inner">12dp</dimen>
+    <dimen name="recycler_top_margin">-48dp</dimen>
+
+    <dimen name="icon_size">44dp</dimen>
+    <dimen name="icon_container_size">64dp</dimen>
+    <dimen name="category_tile_height">155dp</dimen>
+    <dimen name="hamburger_icon_size">24dp</dimen>
+    <dimen name="hamburger_margin">16dp</dimen>
+
+    <dimen name="text_welcome_size">28sp</dimen>
+    <dimen name="text_username_size">16sp</dimen>
+    <dimen name="text_category_size">16sp</dimen>
+
+    <dimen name="header_content_padding_h">20dp</dimen>
+    <dimen name="header_content_padding_top">56dp</dimen>
+</resources>

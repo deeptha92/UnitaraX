@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_splash"
+    tools:context=".SplashActivity">
+
+    <!-- Animated floating circles (background decoration) -->
+    <View
+        android:id="@+id/splash_circle_teal"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_gravity="top|end"
+        android:layout_marginTop="80dp"
+        android:layout_marginEnd="-40dp"
+        android:background="@drawable/splash_circle_teal"
+        android:alpha="0.4" />
+
+    <View
+        android:id="@+id/splash_circle_coral"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_gravity="bottom|start"
+        android:layout_marginBottom="120dp"
+        android:layout_marginStart="-30dp"
+        android:background="@drawable/splash_circle_coral"
+        android:alpha="0.35" />
+
+    <View
+        android:id="@+id/splash_circle_small"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_gravity="center|start"
+        android:layout_marginStart="40dp"
+        android:background="@drawable/splash_circle_small"
+        android:alpha="0.3" />
+
+    <!-- Main content container -->
+    <LinearLayout
+        android:id="@+id/splash_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="32dp">
+
+        <!-- Logo container with subtle shadow -->
+        <FrameLayout
+            android:id="@+id/splash_logo_container"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center_horizontal">
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/splash_logo_ring"
+                android:alpha="0.5" />
+
+            <ImageView
+                android:id="@+id/splash_logo"
+                android:layout_width="88dp"
+                android:layout_height="88dp"
+                android:layout_gravity="center"
+                android:contentDescription="@null"
+                android:src="@mipmap/ic_launcher"
+                android:scaleType="centerCrop" />
+        </FrameLayout>
+
+        <!-- App name - bold and elegant -->
+        <TextView
+            android:id="@+id/splash_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:fontFamily="@font/poppins_family"
+            android:text="@string/app_name"
+            android:textColor="@color/white"
+            android:textSize="42sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.02"
+            android:shadowColor="#60000000"
+            android:shadowDx="0"
+            android:shadowDy="3"
+            android:shadowRadius="6" />
+
+        <!-- Tagline -->
+        <TextView
+            android:id="@+id/splash_tagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="@font/poppins_family"
+            android:text="@string/header_tagline"
+            android:textColor="@color/text_username"
+            android:textSize="16sp"
+            android:alpha="0.95"
+            android:letterSpacing="0.01" />
+
+        <!-- Animated loading indicator -->
+        <LinearLayout
+            android:id="@+id/splash_loading"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="56dp"
+            android:orientation="horizontal">
+
+            <View
+                android:id="@+id/dot1"
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/splash_dot" />
+
+            <View
+                android:id="@+id/dot2"
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/splash_dot" />
+
+            <View
+                android:id="@+id/dot3"
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:background="@drawable/splash_dot" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

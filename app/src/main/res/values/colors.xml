@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Teal + Coral palette -->
+    <color name="teal">#008080</color>
+    <color name="teal_light">#20B2AA</color>
+    <color name="teal_dark">#006666</color>
+    <color name="coral">#FF7F50</color>
+    <color name="coral_light">#FFAB91</color>
+    <color name="coral_dark">#E57355</color>
+
+    <!-- Header gradient (teal to coral) -->
+    <color name="header_gradient_start">#008080</color>
+    <color name="header_gradient_mid">#2E8B8B</color>
+    <color name="header_gradient_end">#FF7F50</color>
+    <color name="header_blob_overlay">#30FFFFFF</color>
+
+    <!-- Text -->
+    <color name="text_welcome">#FFFFFFFF</color>
+    <color name="text_username">#E8F4F4</color>
+    <color name="text_category_label">#FF1A1A1A</color>
+    <color name="text_secondary">#6B7C8D</color>
+    <color name="divider">#E0E8E8</color>
+
+    <!-- Card -->
+    <color name="card_background">#FFFFFFFF</color>
+    <color name="background_screen">#F0FAFA</color>
+
+    <!-- Accent for inputs, buttons -->
+    <color name="accent">#008080</color>
+
+    <!-- Tip card (soft teal tint) -->
+    <color name="tip_card_bg">#E8F5F5</color>
+
+    <!-- Icon tints - teal/coral harmony -->
+    <color name="icon_area">#008080</color>
+    <color name="icon_energy">#FF7F50</color>
+    <color name="icon_data">#20B2AA</color>
+    <color name="icon_mileage">#FF7F50</color>
+    <color name="icon_length">#008080</color>
+    <color name="icon_power">#FF7F50</color>
+    <color name="icon_pressure">#2E8B8B</color>
+    <color name="icon_speed">#FF7F50</color>
+    <color name="icon_temperature">#FF7F50</color>
+    <color name="icon_time">#008080</color>
+    <color name="icon_volume">#20B2AA</color>
+    <color name="icon_weight">#2E8B8B</color>
+</resources>
